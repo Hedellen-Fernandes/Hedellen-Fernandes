@@ -1,6 +1,6 @@
 # Hi, I'm Hedellen Pereira 👋
 
-**Staff Frontend Engineer** building AI-native systems and micro-frontend platforms at scale.
+**Staff Engineer** building AI-native systems and micro-frontend platforms at scale.
 
 I started my career over a decade ago writing frontend at a small agency, and I've spent every year since chasing the same question: how do you build software that stays reliable when thousands, then millions, of people depend on it not to break?
 
